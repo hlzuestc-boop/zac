@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: demo-ai-location
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: qwen2.5-coder:7b
+    session:
+      # 会话默认有效期（未显式指定 TTL 时）
+      time-to-live: 7d
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: debug
+    com.example.demoailocation: debug
